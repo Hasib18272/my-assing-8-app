@@ -1,0 +1,218 @@
+[
+  {
+    "image": "/images/apps/fitlife.png",
+    "title": "FitLife Tracker",
+    "companyName": "Healthify Labs",
+    "id": 1,
+"description": "Track workouts, calories, and daily activity with smart insights. This focus app takes the proven Pomodoro technique and makes it even more practical for modern lifestyles. Instead of just setting a timer, it builds a complete environment for deep work, minimizing distractions and maximizing concentration. Users can create custom work and break intervals, track how many sessions they complete each day, and review detailed statistics about their focus habits over time. The design is minimal and calming, reducing cognitive load so you can focus entirely on the task at hand. Notifications gently let you know when to pause and when to resume, helping you maintain a healthy rhythm between work and rest.",
+    "size": 48,
+    "reviews": 12450,
+    "ratingAvg": 4.6,
+    "downloads": 850000,
+    "ratings": [
+      { "name": "1 star", "count": 320 },
+      { "name": "2 star", "count": 410 },
+      { "name": "3 star", "count": 1450 },
+      { "name": "4 star", "count": 4200 },
+      { "name": "5 star", "count": 6070 }
+    ]
+  },
+  {
+    "image": "/images/apps/moneymate.png",
+    "title": "MoneyMate",
+    "companyName": "FinCore Inc",
+    "id": 2,
+"description": "Manage expenses, track income, and plan your savings easily. This focus app takes the proven Pomodoro technique and makes it even more practical for modern lifestyles. Instead of just setting a timer, it builds a complete environment for deep work, minimizing distractions and maximizing concentration. Users can create custom work and break intervals, track how many sessions they complete each day, and review detailed statistics about their focus habits over time. The design is minimal and calming, reducing cognitive load so you can focus entirely on the task at hand. Notifications gently let you know when to pause and when to resume, helping you maintain a healthy rhythm between work and rest.",
+    "size": 32,
+    "reviews": 9800,
+    "ratingAvg": 4.4,
+    "downloads": 620000,
+    "ratings": [
+      { "name": "1 star", "count": 280 },
+      { "name": "2 star", "count": 500 },
+      { "name": "3 star", "count": 1800 },
+      { "name": "4 star", "count": 3600 },
+      { "name": "5 star", "count": 3620 }
+    ]
+  },
+  {
+    "image": "/images/apps/taskflow.png",
+    "title": "TaskFlow",
+    "companyName": "Productive Apps",
+    "id": 3,
+"description": "Organize tasks, set reminders, and boost productivity. This focus app takes the proven Pomodoro technique and makes it even more practical for modern lifestyles. Instead of just setting a timer, it builds a complete environment for deep work, minimizing distractions and maximizing concentration. Users can create custom work and break intervals, track how many sessions they complete each day, and review detailed statistics about their focus habits over time. The design is minimal and calming, reducing cognitive load so you can focus entirely on the task at hand. Notifications gently let you know when to pause and when to resume, helping you maintain a healthy rhythm between work and rest.",
+    "size": 27,
+    "reviews": 15600,
+    "ratingAvg": 4.8,
+    "downloads": 1200000,
+    "ratings": [
+      { "name": "1 star", "count": 150 },
+      { "name": "2 star", "count": 260 },
+      { "name": "3 star", "count": 980 },
+      { "name": "4 star", "count": 4200 },
+      { "name": "5 star", "count": 10010 }
+    ]
+  },
+  {
+    "image": "/images/apps/learnly.png",
+    "title": "Learnly",
+    "companyName": "EduSpark",
+    "id": 4,
+"description": "Online learning platform with interactive video lessons. This focus app takes the proven Pomodoro technique and makes it even more practical for modern lifestyles. Instead of just setting a timer, it builds a complete environment for deep work, minimizing distractions and maximizing concentration. Users can create custom work and break intervals, track how many sessions they complete each day, and review detailed statistics about their focus habits over time. The design is minimal and calming, reducing cognitive load so you can focus entirely on the task at hand. Notifications gently let you know when to pause and when to resume, helping you maintain a healthy rhythm between work and rest.",
+    "size": 75,
+    "reviews": 8700,
+    "ratingAvg": 4.3,
+    "downloads": 540000,
+    "ratings": [
+      { "name": "1 star", "count": 390 },
+      { "name": "2 star", "count": 610 },
+      { "name": "3 star", "count": 2100 },
+      { "name": "4 star", "count": 2800 },
+      { "name": "5 star", "count": 2800 }
+    ]
+  },
+  {
+    "image": "/images/apps/musicwave.png",
+    "title": "MusicWave",
+    "companyName": "SoundLab",
+    "id": 5,
+"description": "Stream millions of songs and create custom playlists. This focus app takes the proven Pomodoro technique and makes it even more practical for modern lifestyles. Instead of just setting a timer, it builds a complete environment for deep work, minimizing distractions and maximizing concentration. Users can create custom work and break intervals, track how many sessions they complete each day, and review detailed statistics about their focus habits over time. The design is minimal and calming, reducing cognitive load so you can focus entirely on the task at hand. Notifications gently let you know when to pause and when to resume, helping you maintain a healthy rhythm between work and rest.",
+    "size": 68,
+    "reviews": 22400,
+    "ratingAvg": 4.7,
+    "downloads": 2400000,
+    "ratings": [
+      { "name": "1 star", "count": 540 },
+      { "name": "2 star", "count": 720 },
+      { "name": "3 star", "count": 2600 },
+      { "name": "4 star", "count": 6400 },
+      { "name": "5 star", "count": 12140 }
+    ]
+  },
+  {
+    "image": "/images/apps/travelgo.png",
+    "title": "TravelGo",
+    "companyName": "WanderTech",
+    "id": 6,
+"description": "Plan trips, book hotels, and explore destinations worldwide. This focus app takes the proven Pomodoro technique and makes it even more practical for modern lifestyles. Instead of just setting a timer, it builds a complete environment for deep work, minimizing distractions and maximizing concentration. Users can create custom work and break intervals, track how many sessions they complete each day, and review detailed statistics about their focus habits over time. The design is minimal and calming, reducing cognitive load so you can focus entirely on the task at hand. Notifications gently let you know when to pause and when to resume, helping you maintain a healthy rhythm between work and rest.",
+    "size": 59,
+    "reviews": 6300,
+    "ratingAvg": 4.2,
+    "downloads": 410000,
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 520 },
+      { "name": "3 star", "count": 1700 },
+      { "name": "4 star", "count": 2100 },
+      { "name": "5 star", "count": 1680 }
+    ]
+  },
+  {
+    "image": "/images/apps/foodie.png",
+    "title": "Foodie Express",
+    "companyName": "QuickBite",
+    "id": 7,
+"description": "Order food online from your favorite local restaurants. This focus app takes the proven Pomodoro technique and makes it even more practical for modern lifestyles. Instead of just setting a timer, it builds a complete environment for deep work, minimizing distractions and maximizing concentration. Users can create custom work and break intervals, track how many sessions they complete each day, and review detailed statistics about their focus habits over time. The design is minimal and calming, reducing cognitive load so you can focus entirely on the task at hand. Notifications gently let you know when to pause and when to resume, helping you maintain a healthy rhythm between work and rest.",
+    "size": 52,
+    "reviews": 18800,
+    "ratingAvg": 4.5,
+    "downloads": 1750000,
+    "ratings": [
+      { "name": "1 star", "count": 460 },
+      { "name": "2 star", "count": 730 },
+      { "name": "3 star", "count": 2400 },
+      { "name": "4 star", "count": 5200 },
+      { "name": "5 star", "count": 10010 }
+    ]
+  },
+  {
+    "image": "/images/apps/chatplus.png",
+    "title": "ChatPlus",
+    "companyName": "Connectify",
+    "id": 8,
+"description": "Fast, secure messaging with voice and video calls. This focus app takes the proven Pomodoro technique and makes it even more practical for modern lifestyles. Instead of just setting a timer, it builds a complete environment for deep work, minimizing distractions and maximizing concentration. Users can create custom work and break intervals, track how many sessions they complete each day, and review detailed statistics about their focus habits over time. The design is minimal and calming, reducing cognitive load so you can focus entirely on the task at hand. Notifications gently let you know when to pause and when to resume, helping you maintain a healthy rhythm between work and rest.",
+    "size": 41,
+    "reviews": 30500,
+    "ratingAvg": 4.9,
+    "downloads": 5200000,
+    "ratings": [
+      { "name": "1 star", "count": 120 },
+      { "name": "2 star", "count": 190 },
+      { "name": "3 star", "count": 760 },
+      { "name": "4 star", "count": 5400 },
+      { "name": "5 star", "count": 24030 }
+    ]
+  },
+  {
+    "image": "/images/apps/weatherly.png",
+    "title": "Weatherly",
+    "companyName": "SkyNet Apps",
+    "id": 9,
+"description": "Accurate weather forecasts and real-time alerts. This focus app takes the proven Pomodoro technique and makes it even more practical for modern lifestyles. Instead of just setting a timer, it builds a complete environment for deep work, minimizing distractions and maximizing concentration. Users can create custom work and break intervals, track how many sessions they complete each day, and review detailed statistics about their focus habits over time. The design is minimal and calming, reducing cognitive load so you can focus entirely on the task at hand. Notifications gently let you know when to pause and when to resume, helping you maintain a healthy rhythm between work and rest.",
+    "size": 18,
+    "reviews": 4600,
+    "ratingAvg": 4.1,
+    "downloads": 390000,
+    "ratings": [
+      { "name": "1 star", "count": 220 },
+      { "name": "2 star", "count": 380 },
+      { "name": "3 star", "count": 1400 },
+      { "name": "4 star", "count": 1600 },
+      { "name": "5 star", "count": 1000 }
+    ]
+  },
+  {
+    "image": "/images/apps/notely.png",
+    "title": "Notely",
+    "companyName": "WriteSmart",
+    "id": 10,
+"description": "Simple and fast note-taking with cloud sync. This focus app takes the proven Pomodoro technique and makes it even more practical for modern lifestyles. Instead of just setting a timer, it builds a complete environment for deep work, minimizing distractions and maximizing concentration. Users can create custom work and break intervals, track how many sessions they complete each day, and review detailed statistics about their focus habits over time. The design is minimal and calming, reducing cognitive load so you can focus entirely on the task at hand. Notifications gently let you know when to pause and when to resume, helping you maintain a healthy rhythm between work and rest.",
+    "size": 14,
+    "reviews": 7200,
+    "ratingAvg": 4.6,
+    "downloads": 810000,
+    "ratings": [
+      { "name": "1 star", "count": 140 },
+      { "name": "2 star", "count": 260 },
+      { "name": "3 star", "count": 1200 },
+      { "name": "4 star", "count": 2600 },
+      { "name": "5 star", "count": 3000 }
+    ]
+  },
+  {
+    "image": "/images/apps/shoply.png",
+    "title": "Shoply",
+    "companyName": "EcomWorks",
+    "id": 11,
+"description": "Shop trending products with fast delivery. This focus app takes the proven Pomodoro technique and makes it even more practical for modern lifestyles. Instead of just setting a timer, it builds a complete environment for deep work, minimizing distractions and maximizing concentration. Users can create custom work and break intervals, track how many sessions they complete each day, and review detailed statistics about their focus habits over time. The design is minimal and calming, reducing cognitive load so you can focus entirely on the task at hand. Notifications gently let you know when to pause and when to resume, helping you maintain a healthy rhythm between work and rest.",
+    "size": 66,
+    "reviews": 19800,
+    "ratingAvg": 4.3,
+    "downloads": 2100000,
+    "ratings": [
+      { "name": "1 star", "count": 780 },
+      { "name": "2 star", "count": 1120 },
+      { "name": "3 star", "count": 3200 },
+      { "name": "4 star", "count": 6200 },
+      { "name": "5 star", "count": 8500 }
+    ]
+  },
+  {
+    "image": "/images/apps/gamezone.png",
+    "title": "GameZone",
+    "companyName": "PixelForge",
+    "id": 12,
+    "description": "Play and discover exciting mobile games.",
+    "size": 120,
+    "reviews": 27000,
+    "ratingAvg": 4.7,
+    "downloads": 3500000,
+    "ratings": [
+      { "name": "1 star", "count": 600 },
+      { "name": "2 star", "count": 850 },
+      { "name": "3 star", "count": 2400 },
+      { "name": "4 star", "count": 7100 },
+      { "name": "5 star", "count": 16050 }
+    ]
+  }
+]
